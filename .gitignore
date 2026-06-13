@@ -5,3 +5,4 @@ __pycache__/
 classified_tasks.json
 classified_tasks.csv
 .env
+.env
